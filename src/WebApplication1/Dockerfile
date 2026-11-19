@@ -28,3 +28,8 @@ FROM base AS final
 WORKDIR /app
 COPY --from=publish /app/publish .
 ENTRYPOINT ["dotnet", "WebApplication1.dll"]
+
+
+# docker build -f Dockerfile --no-cache -t webapplication1 .
+# docker run -it --rm -p 5202:8080 --name webapplication1 webapplication1
+# http://localhost:5202/WeatherForecast
