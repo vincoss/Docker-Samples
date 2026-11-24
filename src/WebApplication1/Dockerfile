@@ -32,5 +32,5 @@ ENTRYPOINT ["dotnet", "WebApplication1.dll"]
 
 # docker build -f Dockerfile --no-cache -t webapplication1 .
 # docker run -it -p 5202:8080 --name webapplication1 webapplication1
-# docker run -d --restart unless-stopped -p 5202:8080 --name webapplication1 webapplication1
+# docker run -d --restart unless-stopped --name my-container <image-name>
 # http://localhost:5202/WeatherForecast
